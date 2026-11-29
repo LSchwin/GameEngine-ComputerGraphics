@@ -55,5 +55,8 @@
     <None Include="..\Build\Assets\scenes\scene-skybox.json">
       <Filter>Assets\Scenes</Filter>
     </None>
+    <None Include="..\Build\Assets\textures\Skybox\skybox.cubemap.json">
+      <Filter>Assets\Materials</Filter>
+    </None>
   </ItemGroup>
 </Project>

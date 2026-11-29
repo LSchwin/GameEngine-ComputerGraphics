@@ -37,7 +37,7 @@
         {
           "type": "ModelComponent",
           "model": "models/cube.obj",
-          "materials": [ "materials/skybox.instance.json" ]
+          "materials": [ "materials/bar.instance.json" ]
         }
       ]
     }
