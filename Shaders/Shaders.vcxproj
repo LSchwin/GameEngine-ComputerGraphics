@@ -92,6 +92,10 @@
     <FxCompile Include="phong-normal.frag.hlsl" />
     <FxCompile Include="phong.frag.hlsl" />
     <FxCompile Include="phong.vert.hlsl" />
+    <FxCompile Include="reflection.vert.hlsl" />
+    <CustomBuild Include="refraction.vert.hlsl">
+      <FileType>Document</FileType>
+    </CustomBuild>
     <FxCompile Include="skybox.vert.hlsl" />
   </ItemGroup>
   <ItemGroup>

@@ -31,6 +31,9 @@
     <FxCompile Include="skybox.vert.hlsl">
       <Filter>Shaders</Filter>
     </FxCompile>
+    <FxCompile Include="reflection.vert.hlsl">
+      <Filter>Shaders</Filter>
+    </FxCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="lighting.hlsli">
@@ -39,5 +42,10 @@
     <None Include="uniforms.hlsli">
       <Filter>Shaders</Filter>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="refraction.vert.hlsl">
+      <Filter>Shaders</Filter>
+    </CustomBuild>
   </ItemGroup>
 </Project>
