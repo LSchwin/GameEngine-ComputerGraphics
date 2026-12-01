@@ -14,11 +14,36 @@ int main()
     
     // INITIALIZATION
     Engine::Get().Initialize();
+    auto& renderer = Engine::Get().GetRenderer();
+
+
+
+    //TESTING 
+    auto texture = std::make_shared<Texture>();
+    texture->Create(
+        512,
+        512,
+        SDL_GPU_TEXTUREFORMAT_R8G8B8A8_UNORM,
+        SDL_GPU_TEXTUREUSAGE_COLOR_TARGET | SDL_GPU_TEXTUREUSAGE_SAMPLER,
+        renderer
+    );
+    auto depthTexture = std::make_shared<Texture>();
+    texture->Create(
+        512,
+        512,
+        SDL_GPU_TEXTUREFORMAT_R8G8B8A8_UNORM,
+        SDL_GPU_TEXTUREUSAGE_COLOR_TARGET | SDL_GPU_TEXTUREUSAGE_SAMPLER,
+        renderer
+    );
+
+    //END TESTING
+
+
+
+  
 
     Scene scene;
     scene.Load("scenes/scene-skybox.json"); //flight-helmet/flight-helmet/FlightHelmet.gltf
-  
-    auto& renderer = Engine::Get().GetRenderer();
 
     // MAIN LOOP
     bool quit = false;
