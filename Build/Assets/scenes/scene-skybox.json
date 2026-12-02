@@ -1,7 +1,7 @@
 {
   "actors": [
     {
-      "name": "Camera",
+      "name": "CameraA",
       "type": "Actor",
       "tag": "Camera",
       "active": true,
@@ -39,7 +39,8 @@
           "type": "CameraComponent",
           "fov": 70,
           "near_plane": 0.001,
-          "far_plane": 5000
+          "far_plane": 5000,
+          "aspect_ratio": 1.0
         }
       ]
     },
@@ -87,6 +88,21 @@
           "type": "ModelComponent",
           "model": "models/sphere.obj",
           "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Ogre",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ 4, 0, 0 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/rtt.instance.json" ]
         }
       ]
     }

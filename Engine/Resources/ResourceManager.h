@@ -22,6 +22,21 @@ namespace nu
 			requires std::derived_from<T, Resource>
 		res_t<T> GetWithID(const std::string& id, const std::string& name, Args&& ... args);
 
+		bool AddResource(const std::string& name, const res_t<Resource> resource)
+		{
+			auto iter = m_resources.find(name);
+			if (iter != m_resources.end())
+			{
+				std::cerr << "Resource already exists:" << name << std::endl;
+				return false;
+			}
+
+			resource->SetName(name);
+			m_resources[name] = resource;
+
+			return true;
+		}
+
 		void Clear() { m_resources.clear(); }
 
 	private:
@@ -82,6 +97,8 @@ namespace nu
 		return resource;
 
 	}
+
+	
 
 	inline ResourceManager& Resources() { return ResourceManager::Instance(); }
 }

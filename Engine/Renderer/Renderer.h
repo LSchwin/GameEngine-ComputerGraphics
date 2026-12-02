@@ -8,6 +8,8 @@
 
 namespace nu
 {
+	class Texture;
+
 	class Renderer
 	{
 	public:
@@ -21,8 +23,11 @@ namespace nu
 		bool BeginFrame();
 		bool EndFrame();
 
-		void EndRenderPass();
+		void BeginRenderPass();
+		void BeginRenderPass(Texture& colorTexture, Texture& depthTexture);
 
+
+		void EndRenderPass();
 
 		void SetColor(Uint8 r, Uint8 g, Uint8 b, Uint8 a = 255) const;
 		void SetColor(float r, float g, float b, float a = 1.0f) const;
