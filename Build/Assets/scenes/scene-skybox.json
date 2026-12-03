@@ -92,7 +92,7 @@
       ]
     },
     {
-      "name": "Ogre",
+      "name": "rtt",
       "type": "Actor",
       "active": true,
       "transform": {
@@ -103,6 +103,18 @@
           "type": "ModelComponent",
           "model": "models/sphere.obj",
           "materials": [ "materials/rtt.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "postprocess",
+      "type": "Actor",
+      "active": false,
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/quad.obj",
+          "materials": [ "materials/postprocess.instance.json" ]
         }
       ]
     }

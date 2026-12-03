@@ -58,9 +58,6 @@
     <None Include="..\Build\Assets\textures\Skybox\skybox.cubemap.json">
       <Filter>Assets\Materials</Filter>
     </None>
-    <None Include="..\Build\Assets\materials\bar.instance.json">
-      <Filter>Assets\Materials</Filter>
-    </None>
     <None Include="..\Build\Assets\materials\reflection.material.json">
       <Filter>Assets\Materials</Filter>
     </None>
@@ -74,6 +71,12 @@
       <Filter>Assets\Materials</Filter>
     </None>
     <None Include="..\Build\Assets\materials\rtt.instance.json">
+      <Filter>Assets\Materials</Filter>
+    </None>
+    <None Include="..\Build\Assets\materials\postprocess.instance.json">
+      <Filter>Assets\Materials</Filter>
+    </None>
+    <None Include="..\Build\Assets\materials\postprocess.material.json">
       <Filter>Assets\Materials</Filter>
     </None>
   </ItemGroup>

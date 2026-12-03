@@ -187,7 +187,6 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <None Include="..\Build\Assets\materials\bar.instance.json" />
     <None Include="..\Build\Assets\materials\ground.instance.json" />
     <None Include="..\Build\Assets\materials\lava.instance.json" />
     <None Include="..\Build\Assets\materials\multi.material.json" />
@@ -195,6 +194,8 @@
     <None Include="..\Build\Assets\materials\phong-default.material.json" />
     <None Include="..\Build\Assets\materials\phong-normal.material.json" />
     <None Include="..\Build\Assets\materials\phong.material.json" />
+    <None Include="..\Build\Assets\materials\postprocess.instance.json" />
+    <None Include="..\Build\Assets\materials\postprocess.material.json" />
     <None Include="..\Build\Assets\materials\reflection.instance.json" />
     <None Include="..\Build\Assets\materials\reflection.material.json" />
     <None Include="..\Build\Assets\materials\refraction.instance.json" />
