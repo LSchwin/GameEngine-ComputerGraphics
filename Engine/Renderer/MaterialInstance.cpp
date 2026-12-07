@@ -124,6 +124,15 @@ namespace nu
 
 	void MaterialInstance::UpdateGui()
 	{
+		if (m_material->GetMaterialType() == MaterialType::Lit)
+		{
+
+		}
+		else if (m_material->GetMaterialType() == MaterialType::PostProcess)
+		{
+
+		}
+
 		ImGui::ColorEdit4("Base Color", glm::value_ptr(m_data.baseColor));
 		ImGui::ColorEdit3("Specular Color", glm::value_ptr(m_data.specularColor));
 		ImGui::SliderFloat("Shininess", &m_data.shininess, 2, 256); 
@@ -132,9 +141,16 @@ namespace nu
 		ImGui::DragFloat2("Tiling", glm::value_ptr(m_data.tiling), 0.1f);
 		ImGui::DragFloat2("Offset", glm::value_ptr(m_data.offset), 0.1f);
 
-		ImGui::SliderFloat("IOR", &m_data.params[0], 1, 3);
 
+		ImGui::SliderFloat("IOR", &m_data.params[0], 1, 3);
 		ImGui::DragFloat("Param 1", &m_data.params[1]);
+
+
+		ImGui::CheckboxFlags("Grayscale", &m_data.iparams[0], (uint32_t)PostProcess::GRAYSCALE);
+		ImGui::CheckboxFlags("Invert", &m_data.iparams[0], (uint32_t)PostProcess::INVERT);
+		//ImGui::CheckboxFlags("Grayscale", &m_data.iparams[0], (uint32_t)PostProcess::GRAYSCALE);
+		//ImGui::CheckboxFlags("Grayscale", &m_data.iparams[0], (uint32_t)PostProcess::GRAYSCALE);
+		//ImGui::CheckboxFlags("Grayscale", &m_data.iparams[0], (uint32_t)PostProcess::GRAYSCALE);
 
 		ImGui::Separator();
 		ImGui::TextColored({ 0, 1, 0, 1 }, "Textures");
