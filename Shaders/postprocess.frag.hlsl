@@ -46,16 +46,23 @@ float4 main(Input input) : SV_Target0
     
     
     //posterize
-    //float levels = max(2.0, (float)2);
-    //color = floor(color * (levels - 1.0) + 0.5) / (levels - 1.0);
+    if (material.iparams[0] & POSTERIZE)
+    {
+        float levels = max(2.0, (float)2);
+        color = floor(color * (levels - 1.0) + 0.5) / (levels - 1.0);
+    }
     
     //invert
     if (material.iparams[0] & INVERT) color = float3(1, 1, 1) - color;
 
     //scanline
-
-    //if (fmod(input.position.y, 3.0) < 1.0)
-    //    color *= 0.75;
+    if (material.iparams[0] & SCANLINE)
+    {
+        if (fmod(input.Position.y, 3.0) < 1.0)
+            color *= 0.75;
+    }
+        
+    
     
     //grayscale
     if (material.iparams[0] & GRAYSCALE)
