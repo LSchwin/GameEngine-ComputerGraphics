@@ -2,5 +2,8 @@
 	"type": "material",
 	"vertex_shader": "shaders/reflection.vert",
 	"fragment_shader": "shaders/cubemap.frag",
-	"textures": [ "cube_map" ]
+	"textures": [ "cube_map" ],
+	"pipeline": {
+		"cull_mode": "front"
+	}
 }

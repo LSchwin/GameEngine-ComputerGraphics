@@ -187,6 +187,7 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
+    <None Include="..\Build\Assets\materials\bar.instance.json" />
     <None Include="..\Build\Assets\materials\ground.instance.json" />
     <None Include="..\Build\Assets\materials\lava.instance.json" />
     <None Include="..\Build\Assets\materials\multi.material.json" />

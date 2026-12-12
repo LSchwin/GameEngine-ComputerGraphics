@@ -4,7 +4,7 @@
 	"tiling": [ 1, 1 ],
 	"textures": { "base_map": "textures/M_MATERIAL_base_color.png" },
 	"pipeline": {
-		"cull_mode": "front",
+		"cull_mode": "back",
 		"depth_compare": "less_equal",
 		"depth_test": true,
 		"depth_write": false

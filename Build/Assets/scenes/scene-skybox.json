@@ -45,49 +45,40 @@
       ]
     },
     {
-      "name": "skybox",
+      "name": "SkyboxKinda",
       "type": "Actor",
-      "tag": "skybox",
       "active": true,
       "transform": {
         "position": [ 0, 0, 0 ],
+        "rotation": [ 0, 180, 0 ],
         "scale": [ 100, 100, 100 ]
-      },
-      "components": [
-        {
-          "type": "ModelComponent",
-          "model": "models/cube.obj",
-          "materials": [ "materials/skybox.instance.json" ]
-        }
-      ]
-    },
-    {
-      "name": "Reflection",
-      "type": "Actor",
-      "active": true,
-      "transform": {
-        "position": [ -2, 0, 0 ]
       },
       "components": [
         {
           "type": "ModelComponent",
           "model": "models/sphere.obj",
           "materials": [ "materials/reflection.instance.json" ]
+        },
+        {
+          "type": "RotatorComponent",
+          "rotation": [ 30, 0, 0 ]
         }
       ]
     },
     {
-      "name": "Refraction",
+      "name": "Light1",
       "type": "Actor",
+      "tag": "Light",
       "active": true,
       "transform": {
-        "position": [ 2, 0, 0 ]
+        "rotation": [ -60, 30, 0 ]
       },
       "components": [
         {
-          "type": "ModelComponent",
-          "model": "models/sphere.obj",
-          "materials": [ "materials/refraction.instance.json" ]
+          "type": "LightComponent",
+          "light_type": "directional",
+          "color": [ 0.5, 0.5, 0.5 ],
+          "intensity": 1.0
         }
       ]
     },
@@ -96,7 +87,7 @@
       "type": "Actor",
       "active": true,
       "transform": {
-        "position": [ 4, 0, 0 ]
+        "position": [ 4, 0, 10 ]
       },
       "components": [
         {
@@ -115,6 +106,232 @@
           "type": "ModelComponent",
           "model": "models/quad.obj",
           "materials": [ "materials/postprocess.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "rat",
+      "type": "Actor",
+      "tag": "rat",
+      "active": true,
+      "transform": {
+        "position": [ 0, 0.33, 0.2 ],
+        "scale": [ 4, 4, 4 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/street_rat_4k.gltf/street_rat_4k.gltf"
+        }
+      ]
+    },
+    {
+      "name": "rock",
+      "type": "Actor",
+      "tag": "rock",
+      "active": true,
+      "transform": {
+        "position": [ 0, 0, 0 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/namaqualand_boulder_03_4k.gltf/namaqualand_boulder_03_4k.gltf"
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ 10, 3, 7 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ -10, 9, 10 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ -5, -1, 3 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ 8, 1, 15 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ -12, -10, 12 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "rtt",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ 4, 8, -10 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/rtt.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "rtt",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ -17, 7, 2 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/rtt.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "rtt",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ 20, -7, 9 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/rtt.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ 12, -9, -12 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ -2, 12, 4 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ -9, 1, -12 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ 4, -4, -4 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
+        }
+      ]
+    },
+    {
+      "name": "Refraction",
+      "type": "Actor",
+      "active": true,
+      "transform": {
+        "position": [ -4, -4, 13 ]
+      },
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/sphere.obj",
+          "materials": [ "materials/refraction.instance.json" ]
         }
       ]
     }

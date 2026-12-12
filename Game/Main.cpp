@@ -17,10 +17,6 @@ int main()
     Engine::Get().Initialize();
     auto& renderer = Engine::Get().GetRenderer();
 
-
-
-
-
     //TESTING 
     auto colorTexture = std::make_shared<Texture>();
     colorTexture->Create(
@@ -42,11 +38,6 @@ int main()
         renderer
     );
     //END TESTING
-
-
-
-
-  
 
     Scene scene;
     scene.Load("scenes/scene-skybox.json"); //flight-helmet/flight-helmet/FlightHelmet.gltf
